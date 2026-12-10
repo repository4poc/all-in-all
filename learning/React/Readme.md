@@ -1,4 +1,10 @@
-## What is React
+## Source
+
+```
+https://www.udemy.com/course/react-tutorial-and-projects-course
+```
+
+## 2. React
 
 - React is a javascript library for builing UI (User Interfaces)
 - Developed and maintained by Facebook (now Meta)
@@ -6,25 +12,23 @@
 - Other competetors - Angular, Vue
 - React is all about components
   - Component Benetifs
-    - Independent, Isolated and Reusable User Interfaces, so change in one component would not break you entire app.
-    - Easy to make changes, as just identify the component and make changes
-    - **Virutal DOM**, Not whole application is rerendered, on a component updated. Which results into better speed and user experience
+    1. Independent, Isolated and Reusable User Interfaces, so change in one component would not break you entire app.
+    2. **Virutal DOM**, Not whole application is rerendered, on a component updated. Which results into better speed and user experience
 
-## Pre-requisites
+## 5. Pre-requisites
 
 - HTML
 - CSS
 - JavaScript (As React is a JavaScript Library)
 
-## Development Environment Setup
+## 9. Development Environment Setup
 
 - Browser
   - Google Chrome
-    - React Developer Tool Extension
-- Text Editor
-  - VS Code
+    - Extension - React Developer Tool
+  - VS Code Editor
 - Node.js
-  - An open-source , cross-platform JavaScript runtime platform
+  - An open-source , cross-platform - JavaScript runtime platform
   - Allow us to run JavaScript outside Browser and Develop fast.
 
   How to check is node.js installed or not?
@@ -37,7 +41,7 @@
 
   - Always recommended to install LTS version instead of current version. Less chances of bugs.
 
-## Create-React-App
+## 14. Create-React-App
 
 - Used to create project structure with a sample react application, that helps us develop fast.
 - More better option is **Vite** (Veet)
@@ -46,7 +50,7 @@
 npx create-react-app frontend-app
 ```
 
-- When we install Node.js, it also install **NPM** (Node Package Manager)
+- When we install Node.js, it also install **NPM** (Node Package Manager) - JS Package Manager
 - NPM allow use to quickly install/update/remove external JavaScript Packages.
 
   ```
@@ -55,14 +59,16 @@ npx create-react-app frontend-app
   npm i <package-name>
   ```
 
-## Folder Structure
+## 17. Folder Structure
 
 - node_modules
   - Node packages sepecified in package.json
   - Child Dependencies
+
     ```
     npm clean
     ```
+
 - public
   - index.html
     - div "root"
@@ -84,7 +90,7 @@ npx create-react-app frontend-app
     - test
 
       ```
-      npm run <start/test/build>
+      npm run <start/test/build/Custom Command>
 
       npm run start = npm start
       ```
@@ -101,13 +107,13 @@ npx create-react-app frontend-app
 - .gitignore
   - /node_modules (Huge in Size)
 
-## Remove Boiler Plate Code
+## 18. Remove Boiler Plate Code
 
 - remove src folder
 - create src folder
 - create index.js with base component
 
-## First Component
+## 19. First Component - JSX (JavaScript function that returns HTML)
 
 ```
 function Greeting(){
@@ -127,73 +133,85 @@ Const Greeting = () => {
 export default Greeting
 ```
 
-## Difference between JS function and React Component
+We use arrow functions in React because
 
-- Starts with Capital letter
-- Must return JSX (HTML)
-- Always Closing Tags.
-- Export it (export default Greeting)
+- they provide concise syntax, make functional components and event handlers easier to write,
+- preserve `this` context. This is especially helpful in class components because we don't need to manually bind event handler methods.
+- They are also convenient when working with hooks, callbacks, and array methods like map and filter."
+
+Difference between JS function and React Component
+
+1. Starts with Capital letter
+2. Must return JSX (HTML)
+3. Always Closing Tags.
+4. Export it (export default Greeting)
 
 In react you can many component but only one root component that contains all the other components.
 
-## Extensions and settings
+## 20. Extensions and settings
 
-- Auto rename tags
-- Highlight matching tags
-- ES7 + React/Redux-Native Snippets (dsznajder)
-  - rafce (An Arrow function with export)
-  - rfce (An regular function with export)
+1. Auto rename tags
+2. Highlight matching tags
+3. ES7 + React/Redux-Native Snippets (dsznajder)
 
-    ![alt text](images/{056EED7D-D4B6-429B-B2B0-A5E5528A8EC0}.png)
+- rafce (An Arrow function with export)
+- rfce (An regular function with export)
 
-  - Auto import react at top
+  ![alt text](images/{056EED7D-D4B6-429B-B2B0-A5E5528A8EC0}.png)
 
-    ![alt text](images/{96B8061D-80CF-48A6-8EDB-65360D95465B}.png)
-    - prior to react 17 we had to import react at top, but no longer now.
+- Auto import react at top
 
-      ![alt text](images/{F984F5A5-F0C0-4C61-B841-73508666E8EA}.png)
+  ![alt text](images/{96B8061D-80CF-48A6-8EDB-65360D95465B}.png)
+  - prior to react 17 we had to import react at top, but no longer now.
 
-- Prettier - Code Formatter
-  - settings
+    ![alt text](images/{F984F5A5-F0C0-4C61-B841-73508666E8EA}.png)
 
-    ![alt text](images/{29243F03-0CFE-4B0D-B952-51110C35FEAC}.png)
+4. Prettier - Code Formatter
 
-  - Format on save/paste
+- settings
 
-    ![alt text](images/{1416C3A1-08E9-4EE2-9549-4413340C8E84}.png)
+  ![alt text](images/{29243F03-0CFE-4B0D-B952-51110C35FEAC}.png)
 
-  - Default Formatter : Prettier
+- Format on save/paste
 
-    ![alt text](images/{D30B5E43-3BF4-4D92-9E1C-B08E9274210D}.png)
+  ![alt text](images/{1416C3A1-08E9-4EE2-9549-4413340C8E84}.png)
+
+- Default Formatter : Prettier
+
+  ![alt text](images/{D30B5E43-3BF4-4D92-9E1C-B08E9274210D}.png)
 
 ![alt text](images/{429723C3-71C2-477C-804A-0D9E44C37E31}.png)
 
-## JSX Rules
+## 22. JSX Rules
 
-- Always return a single element
-  - < section ></ section >
-  - < article >< article />
-  - Fragments : <></> (no unecessary div parent element in the DOM)
-- Use camelCase for property names, to distiguish it from the native HTML properties, which are all lowercase.
-  - onClick
-  - htmlFor
-  - readOnly
-- In JSX, Use `className` prop to assign a `CSS Class` instead of `class` (which is a JavaScript reserved keyword)
+1. Always return a single element
 
-  ![alt text](images/{68F2993B-166B-4B01-BE47-7285EBE8B4FE}.png)
+- < section ></ section >
+- < article >< article />
+- Fragments : <></> (no unecessary div parent element in the DOM)
 
-- All tags have closing tags (In native HTLM we have few exceptions like img)
-- Use paranthesis while returning
+2. Use camelCase for property names, to distiguish it from the native HTML properties, which are all lowercase.
 
-  ![alt text](images/{293BC8EA-117F-4668-AFFE-92E25EBA8AD7}.png)
+- onClick
+- htmlFor
+- readOnly
 
-## Nested Components
+3. In JSX, Use `className` prop to assign a `CSS Class` instead of `class` (which is a JavaScript reserved keyword)
+
+![alt text](images/{68F2993B-166B-4B01-BE47-7285EBE8B4FE}.png)
+
+4. All tags have closing tags (In native HTLM we have few exceptions like img)
+5. Use paranthesis while returning
+
+![alt text](images/{293BC8EA-117F-4668-AFFE-92E25EBA8AD7}.png)
+
+## 23. Nested Components
 
 ![alt text](images/{17E1CB6B-4898-4D20-9F32-660BB31D607F}.png)
 
-## React Developer Tool
+## 24. React Developer Tool
 
-This extension allow us to inpect and debug the component hierarchy, state and props in the react appication.
+This extension allow us to inspect and debug the component hierarchy, state and props in the react appication.
 
 ![alt text](images/{9C4EEEB5-0148-48BC-BB33-BE691B10E6ED}.png)
 
@@ -207,13 +225,13 @@ Very useful in understanding and debugging components
 
 React Component is defined as a JS Function, but is used in JSX like `<Book\>` not Book(),
 
-## Advantage of Components based Architecture
+Advantage of Components based Architecture
 
 - Moduler codebase
 - Easy to maintain
 - Reusability
 
-## Local Images (public folder)
+## 27. Images (public folder)
 
 - Remote Images
   - hosted outside like on S3 Buckets or Azure Storage Account
@@ -229,7 +247,7 @@ React Component is defined as a JS Function, but is used in JSX like `<Book\>` n
 
     ![alt text](images/{25075372-B377-4FBA-9A1B-1B391E781022}.png)
 
-## JSX - CSS
+## 28. JSX - CSS
 
 **Inline CSS**
 In JSX, for inline CSS, use `style` prop, which uses a JavaScript Object Format, enable dynamic styling.
@@ -240,15 +258,11 @@ The value should be an object with camelCase property names.
 return (
   <>
     <div style={
-      ## JS Object
-      {
-        background :'red',
-        color : 'black'
-      }
-    }>
-
-
-
+                {
+                  background :'red',
+                  color : 'black'
+                }
+              }>
     </div>
   </>
 )
@@ -280,7 +294,7 @@ return (
 
 ```
 
-## JSX - JavaScript
+## 29. JSX - JavaScript
 
 - {} in JSX can contains JavaScript expression returning a value
 - { expression } - Must return some value
@@ -300,9 +314,10 @@ const randomMessage = (message) => {
 return (
   <>
     <img src={img} alt={title}>
-    <h1>{heading}</h1>
-    <h2>{randomMessage(heading)}</h2>
-  </img>
+        <h1>{heading}</h1>
+        <h2>{randomMessage(heading)}</h2>
+    </img>
+  </>
 )
 
 ```
@@ -319,7 +334,7 @@ We can use JavaScript function on string values
 
 The downside of this appraoch is that the `Book` Component is private and can't be reused with other components.
 
-## Arguments and Paramters
+## 30. Arguments and Paramters
 
 In vanila JavaScript,
 
@@ -334,11 +349,11 @@ In React, we pass values to the Componets using `Props`
 
 If you dont provide the props values, either you will be displayed nothing or get an error.
 
-## Dynamic Parameters
+## 31. Dynamic Parameters
 
 ![alt text](images/{83DFEE94-05A5-4C40-8344-3AFA310E400A}.png)
 
-## Props Multiple Approaches
+## 32. Props Multiple Approaches
 
 ```
 const book1 = {
@@ -384,7 +399,7 @@ Alternate Approach
 
 Downside, you can't log `props` within the component.
 
-## Children Props
+## 33. Children Props
 
 - Everything we rendered within the Component tags
 - Used while setting up Context API
